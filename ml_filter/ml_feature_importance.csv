@@ -1,0 +1,13 @@
+feature,importance
+orb_momentum_pct,0.0933729
+orb_range_vs_atr,0.08928191
+orb_volume_vs_avg,0.08696851
+orb_vs_prev_low,0.08631721
+orb_body_ratio,0.08596429
+day_of_week,0.08560806
+orb_range,0.08434835
+gap_pct,0.0827813
+vwap_vs_orbmid,0.081805535
+orb_range_percentile,0.07984653
+orb_vs_prev_high,0.07867945
+orb_first_bar_dir,0.06502596

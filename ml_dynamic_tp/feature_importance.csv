@@ -1,0 +1,12 @@
+feature,importance
+intraday_atr,0.14819959
+orbRange,0.101158455
+orb_momentum,0.09497642
+orb_body_ratio,0.08818041
+atr_trend,0.08651241
+intraday_atr_std,0.085704334
+orb_range_vs_atr14,0.08414756
+orb_range_vs_intra,0.08247832
+gap_pct,0.079206236
+day_of_week,0.07556746
+vwap_vs_mid,0.07386882
